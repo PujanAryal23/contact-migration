@@ -1,0 +1,5 @@
+2025/11/02-12:54:14.130 2888a Reusing MANIFEST /home/pujan-aryal/contact-migration/.browser_profile/Default/Local Storage/leveldb/MANIFEST-000001
+2025/11/02-12:54:14.133 2888a Recovering log #11
+2025/11/02-12:54:14.134 2888a Level-0 table #15: started
+2025/11/02-12:54:14.178 2888a Level-0 table #15: 19042 bytes OK
+2025/11/02-12:54:14.212 2888a Delete type=0 #11
