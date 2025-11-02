@@ -60,7 +60,7 @@ KLAVIYO_API_KEY=your-klaviyo-api-key
 # BROWSER_PERSISTENT_PATH=./browser_profile
 ```
 
-**Note**: The tool uses a persistent browser context, which means you'll need to log in to Omnisend manually the first time. After that, the browser session will be saved, and you won't need to enter credentials again (or deal with email verification).
+**Note**: The tool uses a persistent browser context, which means you'll need to log in to Omnisend manually the first time. After that, the browser session will be saved, and you won't need to enter credentials again and deal with email verification.
 
 ### Getting Your Klaviyo API Key
 
